@@ -1,0 +1,31 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Weather App</h1>
+
+    <div class="controls">
+      <input id="cityInput" placeholder="Enter city (or use geolocation)" />
+      <button id="searchBtn">Search</button>
+      <button id="geoBtn">Use My Location</button>
+      <button id="approxBtn">Use Approximate Location</button>
+    </div>
+
+    <div id="result" class="card hidden">
+      <h2 id="place"></h2>
+      <div id="current"></div>
+      <div id="details"></div>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+  </div>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
